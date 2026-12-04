@@ -1,4 +1,4 @@
- Day 01 - LLM Integration & Chatbot Development
+  - LLM Integration & Chatbot Development
 
 My first day of Generative AI hands-on practice.
 
